@@ -59,7 +59,7 @@ images:
     registry: quay.io
     repository: prometheus-operator/prometheus-operator
     # renovate: datasource=docker depName=quay.io/prometheus-operator/prometheus-operator
-    tag: v0.95.2
+    tag: v0.96.0
   # Ships with the operator release and must match its tag.
   prometheus-config-reloader:
     registry: quay.io
