@@ -355,6 +355,7 @@ spec:
   replicas: 1
   selector:
     matchLabels:
+      app.kubernetes.io/name: "adept"
       control-plane: "controller-manager"
   template:
     metadata:

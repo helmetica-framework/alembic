@@ -52,7 +52,16 @@ local render(s, name) =
     local base = common.patchContainer(
       'manager', d, function(c)
         c { image: common.imageFor(s, name) }
-    );
+    ) + {
+      spec+: {
+        local appName = super.template.metadata.labels['app.kubernetes.io/name'],
+        selector+: {
+          matchLabels+: {
+            'app.kubernetes.io/name': appName,
+          },
+        },
+      },
+    };
     if std.objectHas(special, name) then special[name](s, base) else base;
 
   {
