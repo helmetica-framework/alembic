@@ -97,7 +97,7 @@ controllers:
       default: config/default
   adept:
     # renovate: datasource=github-tags depName=helmetica-framework/adept
-    version: v0.1.0-dev7
+    version: v0.1.0
     order: 40
     namespace: adept-system
     dirs:
