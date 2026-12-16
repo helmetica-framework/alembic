@@ -482,6 +482,7 @@ spec:
   replicas: 1
   selector:
     matchLabels:
+      app.kubernetes.io/name: chrysopoeia
       control-plane: controller-manager
   template:
     metadata:
@@ -642,6 +643,7 @@ spec:
       serverName: chrysopoeia-controller-manager-metrics-service.chrysopoeia-system.svc
   selector:
     matchLabels:
+      app.kubernetes.io/name: chrysopoeia
       control-plane: controller-manager
 ---
 apiVersion: admissionregistration.k8s.io/v1

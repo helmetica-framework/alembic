@@ -70,7 +70,7 @@ images:
 controllers:
   chrysopoeia:
     # renovate: datasource=github-tags depName=helmetica-framework/chrysopoeia
-    version: v0.5.0
+    version: v0.5.1
     # No order: rendered by the chrysopoeia module.
     dirs:
       crd: config/crd
