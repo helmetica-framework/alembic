@@ -283,6 +283,7 @@ spec:
   replicas: 1
   selector:
     matchLabels:
+      app.kubernetes.io/name: "custos"
       control-plane: "controller-manager"
   template:
     metadata:
@@ -297,7 +298,7 @@ spec:
         - "controller"
         - "--metrics-bind-address=:8443"
         - "--leader-elect"
-        - "--gather-image=ghcr.io/helmetica-framework/custos:v0.1.4"
+        - "--gather-image=ghcr.io/helmetica-framework/custos:v0.1.5"
         env:
         - name: "POD_NAMESPACE"
           valueFrom:
@@ -307,7 +308,7 @@ spec:
           valueFrom:
             resourceFieldRef:
               resource: "limits.memory"
-        image: "ghcr.io/helmetica-framework/custos:v0.1.4"
+        image: "ghcr.io/helmetica-framework/custos:v0.1.5"
         livenessProbe:
           httpGet:
             path: "/healthz"
